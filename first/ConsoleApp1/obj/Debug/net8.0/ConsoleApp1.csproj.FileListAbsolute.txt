@@ -1,0 +1,14 @@
+C:\learn\Sibgyti\MTP\first\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.exe
+C:\learn\Sibgyti\MTP\first\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.deps.json
+C:\learn\Sibgyti\MTP\first\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.runtimeconfig.json
+C:\learn\Sibgyti\MTP\first\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.dll
+C:\learn\Sibgyti\MTP\first\ConsoleApp1\bin\Debug\net8.0\ConsoleApp1.pdb
+C:\learn\Sibgyti\MTP\first\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+C:\learn\Sibgyti\MTP\first\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.AssemblyInfoInputs.cache
+C:\learn\Sibgyti\MTP\first\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.AssemblyInfo.cs
+C:\learn\Sibgyti\MTP\first\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.csproj.CoreCompileInputs.cache
+C:\learn\Sibgyti\MTP\first\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.dll
+C:\learn\Sibgyti\MTP\first\ConsoleApp1\obj\Debug\net8.0\refint\ConsoleApp1.dll
+C:\learn\Sibgyti\MTP\first\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.pdb
+C:\learn\Sibgyti\MTP\first\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.genruntimeconfig.cache
+C:\learn\Sibgyti\MTP\first\ConsoleApp1\obj\Debug\net8.0\ref\ConsoleApp1.dll

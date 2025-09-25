@@ -1,0 +1,44 @@
+cat_cols = list(df.select_dtypes(include=['object', 'category', 'string']).columns)
+
+numeric_low_card = [c for c in df.select_dtypes(include=['number']).columns if df[c].nunique(dropna=True) <= 10]
+for c in numeric_low_card:
+    if c not in cat_cols:
+        cat_cols.append(c)
+
+print("\nНайденные категориальные столбцы:", cat_cols)
+
+unique_counts = pd.DataFrame({
+    'column': cat_cols,
+    'n_unique': [df[c].nunique(dropna=False) for c in cat_cols]
+}).sort_values('n_unique', ascending=False).reset_index(drop=True)
+print("\nКоличество уникальных категорий в выбранных колонках:")
+display(unique_counts)
+
+def plot_top_categories(col, top_n=25):
+    s = df[col]
+    n_unique = s.nunique(dropna=False)
+    print(f"\nКолонка: {col}  |  n_unique={n_unique}")
+
+    top_categories = s.value_counts(dropna=False).head(top_n)
+
+    print(f"Топ-{top_n} категорий:")
+    display(top_categories)
+
+    try:
+        plt.figure(figsize=(10, 5))
+
+        plot_data = s[s.isin(top_categories.index)]
+
+        order = top_categories.index
+
+        sns.countplot(x=plot_data, order=order)
+        plt.title(f"Топ-{top_n} категорий в столбце '{col}'")
+        plt.xticks(rotation=45, ha='right')
+        plt.tight_layout()
+        plt.show()
+
+    except Exception as e:
+        print(f"  !!! Ошибка при построении графика для {col}: {e}")
+
+for col in cat_cols:
+    plot_top_categories(col, top_n=25)
